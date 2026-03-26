@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: product-service
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/product_db
+  cloud:
+    sleuth:
+      sampler:
+        probability: 1.0
+
+server:
+  port: 8082
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+logging:
+  level:
+    root: INFO
+    com.ecommerce: DEBUG
